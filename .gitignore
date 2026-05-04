@@ -1,0 +1,34 @@
+# 环境变量
+.env
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 锁文件
+*.lock
+
+# 向量库数据
+chroma_db/
+
+# 临时文件
+temp/
+temp_uploads/
+
+# IDE
+.idea/
+.vscode/
+
+# Claude Code
+.claude/
+
+# 系统文件
+.DS_Store
+Thumbs.db

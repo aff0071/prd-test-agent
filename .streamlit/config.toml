@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#5B9FE8"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#161820"
+textColor = "#E8ECF1"
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+enableXsrfProtection = false

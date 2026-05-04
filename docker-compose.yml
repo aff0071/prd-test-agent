@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  prd-test-agent:
+    build: .
+    container_name: prd-test-agent
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./chroma_db:/app/chroma_db
+      - ./temp_uploads:/app/temp_uploads
+    env_file:
+      - .env
+    environment:
+      - HF_ENDPOINT=https://hf-mirror.com
+    restart: unless-stopped

@@ -1,0 +1,46 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# 笔记（不需要打入镜像）
+notes/
+
+# 向量库数据（通过 volume 挂载，不打入镜像）
+chroma_db/
+
+# 上传临时目录（通过 volume 挂载）
+temp_uploads/
+
+# 环境变量（通过 env_file 注入）
+.env
+
+# Streamlit 配置目录保留（.streamlit/config.toml 需要）
+# .streamlit/
+
+# 文档
+STARTER_PACK.md
+*.md
+
+# 系统文件
+.DS_Store
+Thumbs.db
